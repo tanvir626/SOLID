@@ -1,0 +1,32 @@
+# Build results
+bin/
+**/bin/
+obj/
+**/obj/
+
+
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# ASP.NET Core secrets
+secrets.json
+
+# DotNet Tools
+.dotnet-tools.json
+
+# Logs
+*.log
+
+# Others
+*.vs/
