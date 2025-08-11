@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36310.24 d17.14
+VisualStudioVersion = 17.14.36310.24
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "S_SingleResponsibility", "S_SingleResponsibility\S_SingleResponsibility.csproj", "{00B0F7BF-15CF-446F-924F-9EBDEE055885}"
 EndProject
@@ -12,6 +12,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "I_InterfaceSegregation", "I_InterfaceSegregation\I_InterfaceSegregation.csproj", "{E4949477-CE07-480E-9132-AB446207F57D}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "D_DependencyInversion", "D_DependencyInversion\D_DependencyInversion.csproj", "{6010FB4C-2650-400D-BCBA-AF2239BFB1E9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test", "Test\Test.csproj", "{7468D179-5FE5-4225-A53B-F00B7F451213}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -39,6 +41,10 @@ Global
 		{6010FB4C-2650-400D-BCBA-AF2239BFB1E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6010FB4C-2650-400D-BCBA-AF2239BFB1E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6010FB4C-2650-400D-BCBA-AF2239BFB1E9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7468D179-5FE5-4225-A53B-F00B7F451213}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7468D179-5FE5-4225-A53B-F00B7F451213}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7468D179-5FE5-4225-A53B-F00B7F451213}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7468D179-5FE5-4225-A53B-F00B7F451213}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
